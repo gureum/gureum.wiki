@@ -2,3 +2,6 @@
 
 * [[구름 입력기|GureumKIM]]
 * [[도움말|Help]]
+  * [[설치하기|Help/Install]]
+  * [[환경설정|Help/Preference]]
+  * [[한자 입력|Help/Hanja]]
