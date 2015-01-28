@@ -38,10 +38,3 @@
     $ xcodebuild clean build CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO -workspace Gureum.xcworkspace -scheme OSX
 
 이렇게 코드 사이닝을 우회해서 빌드한 어플리케이션은 오른쪽 클릭을 눌러 컨텍스트 메뉴에서 `열기` 명령으로 실행해야 합니다.
-
-Crashlytics
-========
-[Crashlytics](https://try.crashlytics.com/)는 충돌(Crash) 정보를 수집하는 유용한 서비스입니다. 그러나 직접 빌드할 때는 필요하지 않을 수도 있습니다.
-
-디버깅
-=====
