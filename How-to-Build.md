@@ -15,7 +15,7 @@
 
 2. Git으로 서브모듈을 다운로드 받습니다.
 
-    $ cd gureum
+    $ cd gureum<br />
     $ git submodule update --init --recursive
 
 3. CocoaPods를 실행합니다.
