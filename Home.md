@@ -5,3 +5,4 @@
   * [[설치하기|Help/Install]]
   * [[환경설정|Help/Preference]]
   * [[한자 입력|Help/Hanja]]
+* [[직접 빌드하기|How-to-Build]]
