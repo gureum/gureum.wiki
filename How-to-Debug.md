@@ -7,4 +7,3 @@
 
 Crashlytics
 ========
-[Crashlytics](https://try.crashlytics.com/)는 충돌(Crash) 정보를 얻는 유용한 서비스이지만, 빌드 중에 방해가 되면 코드에서 잠깐 제거해 놓을 수도 있다.
