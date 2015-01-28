@@ -32,8 +32,8 @@
 =====
 애플에서 어플리케이션을 확인하는 기술로, 등록된 개발자의 암호화된 키가 필요합니다.(사용자들의 편의를 위해 매년 개발자 등록비를 납부하는 개발자님께 감사를…) 빌드할 때는 아래 방법으로 이 과정을 우회합니다.
 
-1. Xcode IDE에서 Project의 속성 중 `General→Identify→Signing`을 `None`으로 설정합니다.
-2. 커맨드 라인에서 다음 옵션으로 실행합니다.
+* Xcode IDE에서 Project의 속성 중 `General ▸ Identify ▸ Signing`을 `None`으로 설정합니다.
+* 커맨드 라인에서 다음 옵션으로 실행합니다.
 
     $ xcodebuild clean build CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO -workspace Gureum.xcworkspace -scheme OSX
 
