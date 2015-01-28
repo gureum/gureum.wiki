@@ -41,7 +41,7 @@
 
 Crashlytics
 ========
-[Crashlytics](https://try.crashlytics.com/)는 충돌(Crash) 정보를 수집하는 유용한 서비스입니다. 그러나 빌드할 때 Crashlytics가 필요하지 않거나 오류를 낼 수도 있습니다.
+[Crashlytics](https://try.crashlytics.com/)는 충돌(Crash) 정보를 수집하는 유용한 서비스입니다. 그러나 직접 빌드할 때는 필요하지 않을 수도 있습니다.
 
 디버깅
 =====
