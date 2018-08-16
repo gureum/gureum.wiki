@@ -1,1 +1,1 @@
-![Gureum Logo](http://gureum.io/logo_s.png) Copyright 2011-2014 Jeong YunWon. Visit [gureum.io](http://gureum.io) for more information.
+![Gureum Logo](http://gureum.io/logo_s.png) Copyright 2011-2018 Jeong YunWon. Visit [gureum.io](http://gureum.io) for more information.
