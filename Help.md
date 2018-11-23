@@ -1,5 +1,6 @@
 # 도움말
 이 문서는 업데이트 된 구름 입력기 1.10에 관한 도움말입니다.
+1.10 업데이트 내용은 [1.10 업데이트](https://github.com/gureum/gureum/releases/tag/GureumKIM-1.10.0-pre1)를 통해 확인하세요.
 
 자세한 도움말은 각 링크에서 확인할 수 있습니다.
 * [[설치하기|Help/Install]]
