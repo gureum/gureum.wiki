@@ -2,6 +2,10 @@
 =====
 
 사용중 버그를 발견한 경우 
+
 * 해당 버그 
 * 버그가 발생한 상황
-두가지를 [[여기|https://github.com/gureum/gureum/issues]]에 글로 남겨 주시면 디버그 할 수 있도록 하겠습니다. 감사합니다.
+
+두가지를 [[여기|https://github.com/gureum/gureum/issues]]에 글로 남겨 주시면 디버그 할 수 있도록 하겠습니다. 
+
+감사합니다.
