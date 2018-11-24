@@ -24,7 +24,7 @@
 
 단어로 찾기
 
-![그림: 단어로 찾기](https://user-images.githubusercontent.com/45279201/48964762-07653f00-eff2-11e8-8e07-bd97c2497528.png)
+![그림: 단어로 찾기](https://user-images.githubusercontent.com/45279201/48965063-43e86900-eff9-11e8-9f5b-eeee6df0b99c.png)
 
 영문으로 찾기
 
