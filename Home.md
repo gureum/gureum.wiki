@@ -8,3 +8,4 @@
   * [[이모티콘 입력|Help/emoticon]]
 * [[직접 빌드하기|How-to-Build]]
 * [[디버그|Help/Debug]]
+* [[사용팁|Usage-Tip]]
