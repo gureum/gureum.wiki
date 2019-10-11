@@ -8,11 +8,11 @@
 
 환경설정의 위치가 바뀌었고 환경설정으로 진입시 기존의 나누어져 있는 환경 설정이 아닌 환경설정-키보드에 통합되었습니다.(기존의 방식대로도 진입할 수 있습니다.)
 
-[시스템 단축키 설정](https://github.com/gureum/gureum/wiki/Help-Preference/_edit#시스템-단축키-설정)
+[시스템 단축키 설정](https://github.com/gureum/gureum/wiki/Help-Preference/#시스템-단축키-설정)
 
-[한글 입력기 고급 설정](https://github.com/gureum/gureum/wiki/Help-Preference/_edit#한글-입력기-고급-설정)
+[한글 입력기 고급 설정](https://github.com/gureum/gureum/wiki/Help-Preference/#한글-입력기-고급-설정)
 
-[내부 단축키 설정](https://github.com/gureum/gureum/wiki/Help-Preference/_edit#내부-단축키-설정)
+[내부 단축키 설정](https://github.com/gureum/gureum/wiki/Help-Preference/#내부-단축키-설정)
 
 
 
