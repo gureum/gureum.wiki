@@ -4,3 +4,14 @@
 2. 🇺🇸 U.S. 가 지워지는지 확인하고, 지워진다면 지운다.
 3. Japanese 키보드를 지운다.
 ![결과](https://i.imgur.com/3NQn4UZ.jpg)
+
+## iTerm2 에서 Shift-Space 띄어쓰기 방지
+띄어쓰기로 신경이 쓰였는데 혹시나 하고 시스템 환경설정에서 "이전 입력 소스 선택" 을 Shift-Space 로 지정하니
+신경쓰이는 띄어쓰기가 되지 않았다.
+
+1. 구름입력기의 Shift-Space 설정은 그대로 두었다.
+![구름입력기1](https://imgur.com/3aW3aVL)
+2. 시스템 환경설정에서 Shift-Space 를 설정하려면 "Fn-Shift-Space" 를 눌러야 한다.
+![구름입력기2](https://imgur.com/klBN2QP)
+3. 시스템 환경설정 화면
+![맥설정1](https://imgur.com/sCEewLN)
