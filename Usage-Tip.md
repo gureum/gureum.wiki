@@ -10,8 +10,8 @@
 신경쓰이는 띄어쓰기가 되지 않았다.
 
 1. 구름입력기의 Shift-Space 설정은 그대로 두었다.
-![구름입력기1](https://imgur.com/3aW3aVL)
+![구름입력기1](https://i.imgur.com/3aW3aVL.png)
 2. 시스템 환경설정에서 Shift-Space 를 설정하려면 "Fn-Shift-Space" 를 눌러야 한다.
-![구름입력기2](https://imgur.com/klBN2QP)
+![구름입력기2](https://i.imgur.com/klBN2QP.png)
 3. 시스템 환경설정 화면
-![맥설정1](https://imgur.com/sCEewLN)
+![맥설정1](https://i.imgur.com/sCEewLN.png)
