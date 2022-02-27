@@ -22,11 +22,11 @@
 
 1 먼저 한 글자를 입력합니다.
 
-![그림: 기본 한자 입력](http://gureum.io/help/hanja1-1.png)
+![그림: 기본 한자 입력](https://github.com/gureum/gureum.github.com/raw/master/help/hanja1-1.png)
 
 2 밑줄이 그어진 상태(아직 글자를 입력 중인 상태)에서 한자 단축키(`⌥↵`)를 누르면 후보 창이 나타납니다.
 
-![그림: 한자 후보 창](http://gureum.io/help/hanja1-2.png)
+![그림: 한자 후보 창](https://github.com/gureum/gureum.github.com/raw/master/help/hanja1-2.png)
 
 3 세 가지 방법 가운데 하나로 원하는 한자를 고를 수 있습니다.
 
@@ -34,7 +34,7 @@
 - 상하좌우 방향키를 이용해 원하는 한자를 고르고 `↵`를 누릅니다.
 - 원하는 한자를 마우스로 클릭합니다.
 
-![그림: 한자 입력 완료](http://gureum.io/help/hanja1-3.png)
+![그림: 한자 입력 완료](https://github.com/gureum/gureum.github.com/raw/master/help/hanja1-3.png)
 
 4 한자가 입력되었습니다.
 
@@ -48,16 +48,16 @@
 
 1 ⇧를 누른 상태에서 방향키를 이용하거나 마우스로 드래그하여 원하는 글자를 선택합니다.
 
-![그림: 원하는 단어 선택](http://gureum.io/help/hanja2-1.png)
+![그림: 원하는 단어 선택](https://github.com/gureum/gureum.github.com/raw/master/help/hanja2-1.png)
 
 2 한자 단축키(`⌥↵`)를 누릅니다.
 
-![그림: 한자 입력으로 전환](http://gureum.io/help/hanja2-2.png)
-![그림: 한자 후보 창](http://gureum.io/help/hanja2-3.png)
+![그림: 한자 입력으로 전환](https://github.com/gureum/gureum.github.com/raw/master/help/hanja2-2.png)
+![그림: 한자 후보 창](https://github.com/gureum/gureum.github.com/raw/master/help/hanja2-3.png)
 
 3 나타난 후보를 선택합니다.
 
-![그림: 한자 입력 완료](http://gureum.io/help/hanja2-4.png)
+![그림: 한자 입력 완료](https://github.com/gureum/gureum.github.com/raw/master/help/hanja2-4.png)
 
 이 방식을 사용하면 단어를 모두 입력 후 다시 되돌아와 선택해야 하는 단점이 있습니다. 아래의 '연속 입력' 모드로 더욱 편하게 단어를 입력할 수도 있습니다.
 
@@ -67,16 +67,16 @@
 
 1 `⇧`를 누른 상태에서 방향키를 이용하거나 마우스로 드래그하여 원하는 뜻+발음 묶음을 선택합니다. '구름 운', '나무 목', '물 수' 같은 형태여야 합니다.
 
-![그림: 원하는 단어 선택](http://gureum.io/help/hanja3-1.png)
+![그림: 원하는 단어 선택](https://github.com/gureum/gureum.github.com/raw/master/help/hanja3-1.png)
 
 2 한자 단축키(`⌥↵`)를 누릅니다.
 
-![그림: 한자 입력으로 전환](http://gureum.io/help/hanja3-2.png)
-![그림: 한자 후보 창](http://gureum.io/help/hanja3-3.png)
+![그림: 한자 입력으로 전환](https://github.com/gureum/gureum.github.com/raw/master/help/hanja3-2.png)
+![그림: 한자 후보 창](https://github.com/gureum/gureum.github.com/raw/master/help/hanja3-3.png)
 
 3 나타난 후보를 선택합니다.
 
-![그림: 한자 입력 완료](http://gureum.io/help/hanja3-4.png)
+![그림: 한자 입력 완료](https://github.com/gureum/gureum.github.com/raw/master/help/hanja3-4.png)
 
 이 방식을 사용하면 단어를 모두 입력 후 다시 되돌아와 선택해야 하는 단점이 있습니다. 아래의 '연속 입력' 모드로 더욱 편하게 단어를 입력할 수도 있습니다.
 
@@ -91,13 +91,13 @@
 
 2 변환할 글자를 입력합니다. 
 
-![그림: 한글 입력 시작](http://gureum.io/help/hanja1-2.png)
+![그림: 한글 입력 시작](https://github.com/gureum/gureum.github.com/raw/master/help/hanja1-2.png)
 
 3 위와 같이 입력을 시작하면 바로 한자가 나타나기 시작합니다. 원하는 한자를 고릅니다.
 
 4 한자를 선택해도 한자 입력 모드는 풀리지 않습니다. 연속해서 발음을 입력하고 원하는 한자를 찾아 단어를 완성합니다.
 
-![그림: 한자 입력 완료](http://gureum.io/help/hanja2-4.png)
+![그림: 한자 입력 완료](https://github.com/gureum/gureum.github.com/raw/master/help/hanja2-4.png)
 
 5 `ESC`를 눌러 연속 입력모드를 종료할 수 있습니다. `delete`로 글씨를 지우기 시작하면 자동으로 모드가 종료됩니다. (연속 입력 모드에 대해 모르는 사용자가 우발적으로 연속 입력 모드에 진입한 경우에 당황하더라도 손쉽게 빠져나갈 수 있게 하기 위한 동작이므로 버그가 아닙니다)
 
@@ -110,12 +110,12 @@
 
 2 검색할 한자 뜻을 입력합니다. 후보가 바로 나타납니다.
 
-![그림: 한글 입력 시작](http://gureum.io/help/hanja3-2.png)
-![그림: 한자 후보 창](http://gureum.io/help/hanja3-3.png)
+![그림: 한글 입력 시작](https://github.com/gureum/gureum.github.com/raw/master/help/hanja3-2.png)
+![그림: 한자 후보 창](https://github.com/gureum/gureum.github.com/raw/master/help/hanja3-3.png)
 
 3 글자를 선택합니다.
 
-![그림: 한자 입력 완료](http://gureum.io/help/hanja3-4.png)
+![그림: 한자 입력 완료](https://github.com/gureum/gureum.github.com/raw/master/help/hanja3-4.png)
 
 단어 입력
 ----
@@ -126,12 +126,12 @@
 
 2 검색할 단어를 입력합니다. 후보가 바로 나타납니다.
 
-![그림: 한글 입력 시작](http://gureum.io/help/hanja2-2.png)
-![그림: 한자 후보 창](http://gureum.io/help/hanja2-3.png)
+![그림: 한글 입력 시작](https://github.com/gureum/gureum.github.com/raw/master/help/hanja2-2.png)
+![그림: 한자 후보 창](https://github.com/gureum/gureum.github.com/raw/master/help/hanja2-3.png)
 
 3 글자를 선택합니다.
 
-![그림: 한자 입력 완료](http://gureum.io/help/hanja2-4.png)
+![그림: 한자 입력 완료](https://github.com/gureum/gureum.github.com/raw/master/help/hanja2-4.png)
 
 단축키 변경
 ====
