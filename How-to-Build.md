@@ -16,7 +16,7 @@
 1. 터미널에서 Git으로 구름의 소스를 복사합니다. 굳이 Git을 사용하는 것은 서브모듈을 이용해 필요한 라이브러리를 다운받을 때 편리하기 때문입니다.
 
    ``` console
-   $ git clone git://github.com/gureum/gureum.git
+   $ git clone https://github.com/gureum/gureum.git
    ```
 
 2. Git으로 서브모듈을 다운로드 받습니다.
