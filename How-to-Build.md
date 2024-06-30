@@ -3,11 +3,6 @@
 * [Xcode](https://developer.apple.com/kr/xcode/) — 현재 애플에서 컴파일러를 Xcode IDE와 함께 배포하므로 꼭 필요합니다. 다음 사이트에서 다운받을 수 있습니다.
     - [Apple Developer](https://developer.apple.com/kr/xcode/downloads/) — 회원가입 필요
     - [Mac App Store](https://itunes.apple.com/kr/app/xcode/id497799835?mt=12) — 회원가입 필요
-* [CocoaPods](http://cocoapods.org/) — Xcode의 라이브러리를 관리해주는 프로그램으로, 널리 사용됩니다. 구름도 이 프로그램을 사용합니다. 터미널에서 다음 명령으로 설치합니다.
-
-  ``` console
-  $ sudo gem install cocoapods
-  ```
 
 * Git — ​구름은 Git의 서브모듈 기능을 이용하므로, 커맨드 라인에서 사용할 수 있는 Git이 설치되어 있어야 합니다. 일반적으로 맥의 `/usr/bin/` 폴더에 이미 설치되어 있습니다.
 
@@ -26,13 +21,7 @@
    $ git submodule update --init --recursive
    ```
 
-3. CocoaPods를 실행합니다.
-
-   ``` console
-   $ pod install
-   ```
-
-4. `Gureum.xcworkspace`을 Xcode로 엽니다. 다음과 같은 명령어로도 가능합니다.
+3. `Gureum.xcworkspace`을 Xcode로 엽니다. 다음과 같은 명령어로도 가능합니다.
 
    ``` console
    $ open Gureum.xcworkspace
